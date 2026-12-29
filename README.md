@@ -1,51 +1,30 @@
+![GB. Frontend Engineer working across web, mobile and design systems](./assets/frontend.svg)
+
 # Guilherme Bernardo Silva
 
-I'm Guilherme Bernardo Silva, a dedicated React Frontend Web Developer passionate about crafting elegant and user-centric applications.
+I'm a frontend engineer based in Brazil. I work with **international teams** on products used around the world. Since 2019, I've built web and mobile experiences across banking, climate risk and digital services.
 
-## About Me
+[**Portfolio ↗**](https://gui25-portfolio.vercel.app/en/) · [Résumé (PDF)](https://gui25-portfolio.vercel.app/cv/en.pdf) · [LinkedIn](https://www.linkedin.com/in/guilhermebernardosilva/) · [Em português](https://gui25-portfolio.vercel.app/pt-BR/)
 
-I'm a React Frontend Web Developer passionate about creating interactive and engaging user interfaces. Currently pursuing a degree in Computer Science after becoming a computer technician. 🚀 
+## Selected work
 
-### Technologies I work with:
+**[Neon](https://gui25-portfolio.vercel.app/en/portfolio/neon/) · Banking across web and mobile**  
+I was the frontend point of contact during the ConsigaMais+ handover. I mapped API integrations and worked with UX/UI on the annual FGTS withdrawal flow in **React Native**. I also built administrative interfaces in **Next.js**.
 
-- React, JavaScript, TypeScript, Next.js
-- HTML, CSS, Sass, Styled-components
-- Redux, Gatsby.js, Ruby, Node.js, GraphQL
-- Docker for containerization
-- Storybook for component-driven development
-- Vite and Webpack for frontend tooling
+**[Instituto Votorantim](https://gui25-portfolio.vercel.app/en/portfolio/ivcm/) · Climate risk mapping**  
+As the scope grew, I mapped the remaining frontend work and coordinated parallel **React** deliveries. We shipped the municipal climate vulnerability map in time for **COP28 in Dubai**.
 
-## Skills
+**[BMG Money](https://gui25-portfolio.vercel.app/en/portfolio/bmg-money/) · Cross-border investments**  
+I led the frontend effort alongside colleagues in the US to integrate dollar-denominated investments. We used **React and Redux** to keep related financial data consistent across views.
 
-### Frontend Development
+## How I build
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Sass](https://img.shields.io/badge/-Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Styled-components](https://img.shields.io/badge/-Styled_components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![Gatsby.js](https://img.shields.io/badge/-Gatsby.js-663399?style=for-the-badge&logo=gatsby&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Webpack](https://img.shields.io/badge/-Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
+I work primarily in **TypeScript**, with React and Next.js on the web and React Native on mobile. Across companies, I've helped teams turn recurring UI patterns into shared components, document their states in **Storybook** and test user interactions with **Jest and React Testing Library**.
 
-### Backend & Others
+## Open source
 
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+### [Profolio Kit ↗](https://github.com/gui25/profolio-kit)
 
-### Testing & Practices
+I built Profolio Kit as a personal project to help other professionals show their work. Its visual editor lets people write case studies directly on the page. The template includes **30 languages**, individual pages with localized SEO and a hosted Storybook for exploring the components.
 
-![Jest](https://img.shields.io/badge/-Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Cypress](https://img.shields.io/badge/-Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Clean Code](https://img.shields.io/badge/-Clean_Code-008000?style=for-the-badge)
-
-## Connect with me on LinkedIn:
-
-[![Linkedin Badge](https://img.shields.io/badge/-Guilherme_Bernardo-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/guilherme-bernardo-silva-789217194/)](https://www.linkedin.com/in/guilherme-bernardo-silva-789217194/)
+[Explore the template](https://profolio-kit.vercel.app/en/) · [Browse Storybook](https://profolio-kit.vercel.app/storybook/) · [Read the story behind it](https://gui25-portfolio.vercel.app/en/blog/profolio-kit/)
