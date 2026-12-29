@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304">
+<title>GB. Frontend Engineer</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .cursor { transform-origin: 185px 167px; animation: point 7s ease-in-out infinite }
+  .button { transform-box: fill-box; transform-origin: center; animation: press 7s ease-in-out infinite }
+  .arrow { animation: swap 7s ease-in-out infinite }
+  .check { animation: confirm 7s ease-in-out infinite }
+  .mobile .button, .mobile .arrow, .mobile .check { animation-delay: .38s }
+  .ripple { transform-origin: 172px 161px; animation: pulse 7s ease-out infinite }
+  @keyframes point {
+    0%,10%,90%,100% { transform: translate(38px,23px) }
+    29%,43% { transform: translate(-13px,-6px) }
+    33% { transform: translate(-13px,-6px) scale(.83) }
+    54%,74% { transform: translate(6px,10px) }
+  }
+  @keyframes press {
+    0%,30%,40%,100% { transform: scale(1) }
+    33% { transform: scale(.92) }
+  }
+  @keyframes swap { 0%,32%,75%,100% { opacity:1 } 36%,71% { opacity:0 } }
+  @keyframes confirm { 0%,34%,74%,100% { opacity:0 } 39%,70% { opacity:1 } }
+  @keyframes pulse {
+    0%,32% { opacity:0; transform:scale(.2) }
+    33% { opacity:.9 }
+    44%,100% { opacity:0; transform:scale(2.6) }
+  }
+}
+</style>
+<defs>
+ <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.25" fill="#494949"/></pattern>
+ <linearGradient id="panel" x2="0.4" y2="1"><stop stop-color="#303033"/><stop offset="1" stop-color="#1b1b1d"/></linearGradient>
+</defs>
+<rect width="1200" height="304" rx="21" fill="#121214"/>
+<path fill="url(#grid)" d="M650 0H1180V304H650z"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#faf9f6" font-weight="bold">
+ <text x="57" y="89" font-size="52" letter-spacing="-4">GB<tspan fill="#ff783e">.</tspan></text>
+ <text x="55" y="182" font-size="65" letter-spacing="-3">Frontend Engineer</text>
+</g>
+<text x="60" y="244" fill="#ff8854" font-family="monospace" font-size="24">Web  /  Mobile  /  Design systems</text>
+<g transform="translate(735 44) rotate(-5 170 100)">
+ <rect width="330" height="206" rx="16" fill="url(#panel)" stroke="#69696d"/>
+ <path d="M0 38H330M70 38V206" stroke="#49494c"/>
+ <path d="M20 19h1m13 0h1m13 0h1" stroke="#99999e" stroke-width="7" stroke-linecap="round"/>
+ <path d="M18 63H50" stroke="#ff783e" stroke-width="6" stroke-linecap="round"/>
+ <path d="M18 85H44M18 107H52M18 129H39" stroke="#626265" stroke-width="6" stroke-linecap="round"/>
+ <path d="M104 76h112" stroke="#f4f3f2" stroke-width="13" stroke-linecap="round"/>
+ <path d="M101 103h135M101 118h87" stroke="#929296" stroke-width="6" stroke-linecap="round"/>
+ <g class="button"><rect x="98" y="144" width="106" height="36" rx="8" fill="#ff783e"/>
+ <path class="arrow" d="M133 162h34m-8-8 8 8-8 8" stroke="#141416" stroke-width="3" fill="none"/>
+ <path class="check" opacity="0" d="M141 162l7 7 14-15" fill="none" stroke="#141416" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <g stroke="#ff9f73" fill="#1c1c1f"><path d="M90 136h122v52H90z" stroke-dasharray="4 4" fill="none"/><path d="M87 133h6v6h-6zM209 133h6v6h-6zM87 185h6v6h-6zM209 185h6v6h-6z"/></g>
+ <circle class="ripple" opacity="0" cx="172" cy="161" r="14" fill="none" stroke="#ffbb94" stroke-width="1.5"/>
+ <path class="cursor" d="M185 167l12 42 7-15 17-4z" fill="white" stroke="#171719" stroke-width="3"/>
+</g>
+<g class="mobile" transform="translate(1015 69) rotate(7 56 100)">
+ <rect width="114" height="204" rx="21" fill="#141416" stroke="#757579" stroke-width="2"/>
+ <rect x="9" y="10" width="96" height="184" rx="14" fill="url(#panel)"/>
+ <rect x="39" y="16" width="36" height="7" rx="4" fill="#101012"/>
+ <path d="M25 52h51" stroke="#faf9f6" stroke-width="10" stroke-linecap="round"/>
+ <path d="M23 72h67M23 84h43" stroke="#939398" stroke-width="5" stroke-linecap="round"/>
+ <g class="button"><rect x="20" y="143" width="74" height="30" rx="7" fill="#ff783e"/>
+ <path class="arrow" d="M44 158h26m-7-7 7 7-7 7" stroke="#141416" stroke-width="3" fill="none"/>
+<path class="check" opacity="0" d="M48 158l6 6 12-13" fill="none" stroke="#141416" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></svg>
