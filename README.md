@@ -1,4 +1,7 @@
-![GB. Frontend Engineer working across web, mobile and design systems](./assets/frontend.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/frontend.svg">
+  <img width="1200" alt="GB. Frontend Engineer working across web, mobile and design systems" src="./assets/frontend-motion.svg">
+</picture>
 
 # Guilherme Bernardo Silva
 
